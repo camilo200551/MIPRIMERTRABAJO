@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Oficial | Psycho Bunny</title>
+    <!-- Carga de Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Iconos para los controles del carrusel y redes sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Enlace al archivo CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen">
+
+    <!-- Estructura HTML principal -->
+    <header class="sticky top-0 z-50 bg-black bg-opacity-90 shadow-2xl backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="psycho-logo text-3xl">P S Y C H O B U N N Y</h1>
+            <nav>
+                <a href="#catalogo" class="text-gray-300 hover:text-white transition duration-200 font-medium tracking-wide">CATÁLOGO</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carrusel de imágenes -->
+    <section class="carousel">
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Colección Psycho Bunny">
+                <div class="carousel-caption">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-2">Nueva Colección Otoño 2024</h2>
+                    <p class="text-lg md:text-xl max-w-2xl">Descubre nuestra exclusiva línea de polos y camisetas con diseños únicos que combinan elegancia británica y estilo urbano.</p>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Materiales de calidad">
+                <div class="carousel-caption">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-2">Calidad Inigualable</h2>
+                    <p class="text-lg md:text-xl max-w-2xl">Fabricados con los mejores materiales: algodón piqué de alta densidad y acabados premium que garantizan durabilidad y confort.</p>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1558769132-cb25c5d0d6aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Estilo único">
+                <div class="carousel-caption">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-2">Estilo que Define</h2>
+                    <p class="text-lg md:text-xl max-w-2xl">El icónico conejo de Psycho Bunny representa la audacia y sofisticación que definen nuestra marca. Únete al movimiento.</p>
+                </div>
+            </div>
+            
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Envíos a todo el mundo">
+                <div class="carousel-caption">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-2">Envíos Internacionales</h2>
+                    <p class="text-lg md:text-xl max-w-2xl">Llevamos el estilo Psycho Bunny a todo el mundo. Envíos rápidos y seguros a más de 50 países con garantía de satisfacción.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Controles del carrusel -->
+        <button class="carousel-control prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="carousel-control next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <!-- Indicadores del carrusel -->
+        <div class="carousel-indicators">
+            <div class="carousel-indicator active"></div>
+            <div class="carousel-indicator"></div>
+            <div class="carousel-indicator"></div>
+            <div class="carousel-indicator"></div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <section id="hero" class="text-center mb-16 pt-8">
+            <h2 class="text-5xl sm:text-7xl font-extrabold mb-4 text-white uppercase tracking-tighter">Colección Exclusiva</h2>
+            <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                Diseños atemporales. Descubre el equilibrio perfecto entre estilo británico y audacia neoyorquina.
+            </p>
+        </section>
+
+        <!-- Sección de Catálogo de Productos -->
+        <section id="catalogo">
+            <h3 class="text-4xl font-bold mb-10 border-b-2 border-green-600 pb-4 text-white">Prendas Destacadas</h3>
+            
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Las tarjetas de productos se renderizarán aquí por JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página Mejorado -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">PSYCHO BUNNY</h3>
+                <p class="footer-text">Estilo que desafía convenciones. Calidad que perdura.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-subtitle">ENLACES RÁPIDOS</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#">Nueva Colección</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                    <li><a href="#">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-subtitle">CONTACTO</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> info@psychobunny.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Nueva York, USA</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-subtitle">SÍGUENOS</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Psycho Bunny. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Aviso Legal</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enlaces a los archivos JavaScript -->
+    <script src="js/carousel.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
